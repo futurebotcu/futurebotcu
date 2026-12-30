@@ -28,6 +28,8 @@ I ran a bakery — purchasing, production planning, stock, sales and customer re
 | [**FırınNet Landing**](https://github.com/futurebotcu/firinnet-landing) | Marketing and store-policy website for FırınNet | Next.js · TypeScript · Tailwind |
 | **xAt** *(private repository)* | Prototype autonomous X (Twitter) content agent with dry-run safety defaults | TypeScript · Deno · DeepSeek · Supabase Edge Functions |
 
+**More projects:** [Tanış waitlist site](https://github.com/futurebotcu/nextjs-boilerplate) (Next.js · SQLite) · [Funny IQ Test](https://github.com/futurebotcu/iq-test-app) (Expo · React Native)
+
 Some work — trading research and client projects — is kept in private repositories.
 
 ### How I work
@@ -40,7 +42,7 @@ Some work — trading research and client projects — is kept in private reposi
 ### Technologies
 
 **Languages:** Dart · TypeScript · JavaScript · Python · SQL
-**Frameworks & platforms:** Flutter · Next.js · React · Node.js · Supabase · Firebase
+**Frameworks & platforms:** Flutter · React Native (Expo) · Next.js · React · Node.js · Supabase · Firebase
 **AI & data:** LLM APIs (DeepSeek) · XGBoost · AI-assisted development
 **Testing & delivery:** GitHub Actions · Patrol · Maestro · Jest · Vitest · Playwright
 
@@ -68,6 +70,8 @@ Fırın işlettim; satın almadan üretim planlamaya, stoktan satışa ve müşt
 | [**FırınNet Landing**](https://github.com/futurebotcu/firinnet-landing) | FırınNet tanıtım ve mağaza politika web sitesi | Next.js · TypeScript · Tailwind |
 | **xAt** *(private depo)* | Deneme modu güvenlik varsayılanlarıyla otonom X (Twitter) içerik ajanı prototipi | TypeScript · Deno · DeepSeek · Supabase Edge Functions |
 
+**Diğer projeler:** [Tanış bekleme listesi sitesi](https://github.com/futurebotcu/nextjs-boilerplate) (Next.js · SQLite) · [Funny IQ Test](https://github.com/futurebotcu/iq-test-app) (Expo · React Native)
+
 Bazı çalışmalarım (borsa araştırmaları ve müşteri projeleri) private depolarda tutuluyor.
 
 ### Çalışma yaklaşımım
@@ -80,6 +84,6 @@ Bazı çalışmalarım (borsa araştırmaları ve müşteri projeleri) private d
 ### Teknolojiler
 
 **Diller:** Dart · TypeScript · JavaScript · Python · SQL
-**Framework ve platformlar:** Flutter · Next.js · React · Node.js · Supabase · Firebase
+**Framework ve platformlar:** Flutter · React Native (Expo) · Next.js · React · Node.js · Supabase · Firebase
 **Yapay zekâ ve veri:** LLM API'leri (DeepSeek) · XGBoost · yapay zekâ destekli geliştirme
 **Test ve teslimat:** GitHub Actions · Patrol · Maestro · Jest · Vitest · Playwright
